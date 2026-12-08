@@ -63,3 +63,6 @@ https://arxiv.org/abs/2606.29006
 https://arxiv.org/abs/2609.16252
 https://arxiv.org/abs/2609.37000
 https://incose.onlinelibrary.wiley.com/doi/10.1002/iis2.70175
+https://arxiv.org/abs/2611.09234v1
+https://incose.onlinelibrary.wiley.com/doi/10.1002/iis2.70254
+https://www.gov.uk/government/publications/future-combat-air-system-digital-engineering-strategy
